@@ -1,0 +1,4 @@
+data/raw/
+__pycache__/
+data/scan_tests/
+sessions.csv
